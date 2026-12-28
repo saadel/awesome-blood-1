@@ -102,10 +102,18 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Standard Library & Packages
 
+- [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff.
+- [clot](https://github.com/elcoosp/clot) - Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations.
+- [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses.
+- [Fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
+- [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
+- [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI.
+- [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants.
 - [UI Package](https://github.com/anomalyco/blood/blob/dev/pkg/ui/README.md) - Native GPU UI library with layout, text, controls, accessibility, animation, desktop, mobile, and browser hosts.
 
 ## Editor & IDE
